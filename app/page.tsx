@@ -639,7 +639,7 @@ export default function Home() {
                     rel="noopener noreferrer"
                     className="text-lg font-black text-on-surface underline decoration-primary/30 hover:text-primary transition-colors block"
                   >
-                    +62 822-9935-9184
+                    +62 881-5446-302
                   </a>
                 </div>
               </li>

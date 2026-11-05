@@ -80,7 +80,7 @@ export default function RootLayout({
               "image": "https://www.teknohomeservice.com/logos1.png",
               "@id": "https://www.teknohomeservice.com",
               "url": "https://www.teknohomeservice.com",
-              "telephone": "+6282299359184",
+              "telephone": "+628815446302",
               "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Jl. Gunungsari No.15, Sawunggaling",

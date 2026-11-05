@@ -77,7 +77,7 @@ export default async function CookerhoodCityPage({ params }: PageProps) {
             "provider": {
               "@type": "LocalBusiness",
               "name": "Tekno Home Services",
-              "telephone": "+6282299359184",
+              "telephone": "+628815446302",
               "url": "https://www.teknohomeservice.com",
               "address": {
                 "@type": "PostalAddress",

@@ -2,11 +2,13 @@
  * Helper utility to generate WhatsApp deep links with custom pre-filled messages.
  * This allows the business to know exactly which button/section the customer clicked.
  */
+export const WHATSAPP_PHONE_NUMBER = "628815446302";
+
 export const getWhatsAppLink = (
   context: "general" | "hero" | "cta" | "portfolio" | "comingsoon" = "general",
   customService?: string
 ) => {
-  const phoneNumber = "6282299359184";
+  const phoneNumber = WHATSAPP_PHONE_NUMBER;
   
   let message = "";
   
@@ -39,7 +41,7 @@ export const getCityWhatsAppLink = (
   cityName: string,
   issue?: string
 ) => {
-  const phoneNumber = "6282299359184";
+  const phoneNumber = WHATSAPP_PHONE_NUMBER;
   const message = issue
     ? `Halo Tekno Home Services, saya butuh bantuan perbaikan ${service} di wilayah ${cityName}. Kendalanya: ${issue}. Apakah ada teknisi yang bisa dijadwalkan ke lokasi saya?`
     : `Halo Tekno Home Services, saya ingin memesan layanan servis ${service} untuk area ${cityName}. Bagaimana jadwal kunjungan teknisi terdekat?`;
@@ -53,7 +55,7 @@ export const getPortfolioWhatsAppLink = (
   projectTitle: string,
   location: string
 ) => {
-  const phoneNumber = "6282299359184";
+  const phoneNumber = WHATSAPP_PHONE_NUMBER;
   const message = `Halo Tekno Home Services, saya melihat hasil pengerjaan "${projectTitle}" di ${location} (${cityName}). Saya ingin konsultasi kendala ${service} saya di rumah. Bisa dijadwalkan teknisi?`;
 
   return `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;

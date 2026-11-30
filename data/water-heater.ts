@@ -14,6 +14,7 @@ export interface CityData {
   headline: string;
   subheadline: string;
   statusBadge: string;
+  heroImage: string;
   coverageAreas: string[];
   serviceHighlight: string;
   technicianEta: string;
@@ -38,6 +39,7 @@ export const waterHeaterCities: Record<string, CityData> = {
     headline: "Service Water Heater Jakarta — Bergaransi & Teknisi Berpengalaman",
     subheadline: "Solusi cepat & aman untuk perbaikan water heater listrik, gas, dan tenaga surya. Layanan panggilan ke rumah, apartemen, dan kantor di seluruh wilayah Jakarta.",
     statusBadge: "Layanan Panggilan Area Jakarta & Sekitarnya",
+    heroImage: "/water heater/wh (4).jpeg",
     coverageAreas: [
       "Jakarta Selatan (Pondok Indah, Kebayoran, Cilandak, Kemang, Tebet)",
       "Jakarta Barat (Puri Indah, Kebon Jeruk, Grogol, Kembangan)",
@@ -132,6 +134,7 @@ export const waterHeaterCities: Record<string, CityData> = {
     headline: "Service Water Heater Tangerang — Bergaransi Resmi",
     subheadline: "Teknisi ahli berpengalaman untuk perbaikan water heater di kawasan BSD, Gading Serpong, Karawaci, Alam Sutera, Bintaro, dan seluruh wilayah Tangerang.",
     statusBadge: "Layanan Panggilan Area Tangerang",
+    heroImage: "/water heater/wh (5).jpeg",
     coverageAreas: [
       "BSD City & Serpong",
       "Gading Serpong & Kelapa Dua",
@@ -223,6 +226,7 @@ export const waterHeaterCities: Record<string, CityData> = {
     headline: "Service Water Heater Bogor — Respon Cepat & Bergaransi",
     subheadline: "Layanan perbaikan water heater untuk wilayah Kota Bogor, Sentul City, Cibinong, dan sekitarnya. Air hangat kembali nyaman untuk keluarga Anda.",
     statusBadge: "Layanan Panggilan Area Bogor",
+    heroImage: "/water heater/wh (1).jpeg",
     coverageAreas: [
       "Sentul City & Babakan Madang",
       "Bogor Kota (Baranangsiang, Pajajaran, Yasmin)",
@@ -309,6 +313,7 @@ export const waterHeaterCities: Record<string, CityData> = {
     headline: "Service Water Heater Bali — Spesialis Villa, Rumah & Penginapan",
     subheadline: "Penanganan profesional untuk water heater tenaga surya (solar), listrik, dan gas di Denpasar, Badung, Kuta, Seminyak, Canggu, Sanur, dan sekitarnya.",
     statusBadge: "Spesialis Villa, Rumah Tinggal & Penginapan Bali",
+    heroImage: "/water heater/wh (6).jpeg",
     coverageAreas: [
       "Denpasar (Denpasar Selatan, Barat, Timur, Utara)",
       "Badung (Kuta, Seminyak, Legian, Canggu, Kerobokan)",
@@ -395,6 +400,7 @@ export const waterHeaterCities: Record<string, CityData> = {
     headline: "Service Water Heater Surabaya — Pusat Operasional Utama Siaga 24 Jam",
     subheadline: "Spesialis servis water heater terpercaya di Surabaya. Pengerjaan di tempat oleh teknisi berpengalaman, suku cadang original, respon ekspres, dan bergaransi resmi.",
     statusBadge: "Kantor Pusat Operasional • Siaga 24 Jam",
+    heroImage: "/water heater/wh (3).jpeg",
     coverageAreas: [
       "Surabaya Barat (Citraland, Pakuwon Mall, Graha Famili, Wiyung, Sambikerep, Tandes)",
       "Surabaya Timur (Rungkut, Mulyorejo, Sukolilo, Kenjeran, Dharmahusada)",
@@ -485,6 +491,7 @@ export const waterHeaterCities: Record<string, CityData> = {
     headline: "Service Water Heater Medan — Bergaransi & Teknisi Handal",
     subheadline: "Layanan perbaikan dan perawatan water heater di Kota Medan dan sekitarnya. Cepat, transparan, dan bergaransi resmi.",
     statusBadge: "Layanan Panggilan Area Kota Medan",
+    heroImage: "/water heater/wh (2).jpeg",
     coverageAreas: [
       "Medan Kota & Medan Barat",
       "Medan Petisah & Medan Baru",

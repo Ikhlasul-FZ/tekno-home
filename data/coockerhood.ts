@@ -5,6 +5,7 @@ export interface CityData {
   headline: string;
   subheadline: string;
   statusBadge: string;
+  heroImage: string;
   coverageAreas: string[];
   serviceHighlight: string;
   technicianEta: string;
@@ -46,6 +47,7 @@ export const cookerhoodCities: Record<string, CityData> = {
     headline: "Service Cooker Hood Panggilan Jakarta — Spesialis Penghisap Asap Dapur Bergaransi",
     subheadline: "Solusi perbaikan dan deep cleaning cooker hood model slim, chimney, island, dan built-in. Teknisi siap datang langsung ke rumah, apartemen, kafe, & resto di seluruh Jakarta.",
     statusBadge: "Layanan Panggilan Cooker Hood Area Jakarta & Sekitarnya",
+    heroImage: "/coocker hood/ch (6).jpeg",
     coverageAreas: [
       "Jakarta Selatan (Pondok Indah, Kebayoran Baru, Cilandak, Kemang, Tebet, Jagakarsa)",
       "Jakarta Barat (Puri Indah, Kebon Jeruk, Kembangan, Tanjung Duren, Meruya)",
@@ -114,6 +116,7 @@ export const cookerhoodCities: Record<string, CityData> = {
     headline: "Service Cooker Hood Panggilan Tangerang  — Bergaransi Resmi",
     subheadline: "Layanan perbaikan dan perawatan cooker hood penghisap asap dapur di BSD City, Gading Serpong, Alam Sutera, Bintaro, Karawaci, dan sekitarnya.",
     statusBadge: "Layanan Panggilan Area Tangerang",
+    heroImage: "/coocker hood/ch (1).jpeg",
     coverageAreas: [
       "BSD City, Serpong & Cisauk",
       "Gading Serpong, Paramount & Kelapa Dua",
@@ -183,6 +186,7 @@ export const cookerhoodCities: Record<string, CityData> = {
     headline: "Service Cooker Hood Panggilan Bogor — Cepat, Bersih & Bergaransi",
     subheadline: "Panggilan servis dan pembersihan exhaust penghisap asap dapur ke rumah tinggal, villa, kafe, & restoran di Bogor Kota, Sentul City, Cibubur, hingga Puncak.",
     statusBadge: "Layanan Panggilan Area Bogor & Sekitarnya",
+    heroImage: "/coocker hood/ch (5).jpeg",
     coverageAreas: [
       "Bogor Kota (Pajajaran, Baranangsiang, Bantarjati, Bogor Timur & Tengah)",
       "Sentul City, Babakan Madang",
@@ -252,6 +256,7 @@ export const cookerhoodCities: Record<string, CityData> = {
     headline: "Service Cooker Hood Panggilan Bali — Solusi Villa, Resto & Rumah Tinggal",
     subheadline: "Spesialis servis dan pembersihan cooker hood merk Eropa dan Asia di Denpasar, Badung, Seminyak, Canggu, Sanur, Ubud, dan sekitarnya.",
     statusBadge: "Layanan Panggilan Area Bali & Sekitarnya",
+    heroImage: "/coocker hood/ch (2).jpeg",
     coverageAreas: [
       "Denpasar (Sanur, Renon, Panjer, Denpasar Barat & Utara)",
       "Badung (Kuta, Seminyak, Kerobokan, Canggu, Tibubeneng, Pererenan)",
@@ -321,6 +326,7 @@ export const cookerhoodCities: Record<string, CityData> = {
     headline: "Service Cooker Hood Panggilan Surabaya — Teknisi Ahli & Bergaransi Resmi",
     subheadline: "Layanan servis dinamo, ganti filter karbon, dan deep cleaning cooker hood panggilan terpercaya di Surabaya Barat, Timur, Pusat, Selatan, dan Utara.",
     statusBadge: "Pusat Layanan Teknisi Area Surabaya & Sekitarnya",
+    heroImage: "/coocker hood/ch (4).jpeg",
     coverageAreas: [
       "Surabaya Barat (CitraLand, Graha Family, Pakuwon Mall, Sambikerep, HR Muhammad, Mayjen Sungkono)",
       "Surabaya Timur (Kertajaya, Mulyorejo, Dharmahusada, Rungkut, Galaxy Mall, Sutorejo)",
@@ -390,6 +396,7 @@ export const cookerhoodCities: Record<string, CityData> = {
     headline: "Service Cooker Hood Panggilan Medan — Cepat, Bersih & Bergaransi",
     subheadline: "Teknisi panggilan ahli perbaikan dan pembersihan exhaust cooker hood di Medan Petisah, Medan Selayang, Medan Sunggal, Medan Timur, Polonia, dan sekitarnya.",
     statusBadge: "Layanan Panggilan Area Kota Medan & Sekitarnya",
+    heroImage: "/coocker hood/ch (3).jpeg",
     coverageAreas: [
       "Medan Petisah & Medan Baru",
       "Medan Selayang & Medan Sunggal",

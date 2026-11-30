@@ -205,18 +205,16 @@ export default async function StoveCityPage({ params }: PageProps) {
               {/* Visual Card Column */}
               <div className="lg:col-span-5 relative">
                 <div className="relative mx-auto max-w-md bg-white rounded-[36px] p-6 shadow-2xl border border-primary/10 overflow-hidden">
-                  <div className="relative aspect-4/3 rounded-3xl overflow-hidden mb-6 shadow-md">
+                  <div className="relative rounded-3xl overflow-hidden mb-6 shadow-md">
                     <Image
-                      src="/stove-hero.png"
-                      alt={`Servis Kompor ${data.name}`}
-                      fill
-                      className="object-cover"
+                      src={data.heroImage}
+                      alt={`Jasa Service Kompor ${data.name} dan Sekitarnya - Tekno Home`}
+                      width={1199}
+                      height={1312}
+                      className="w-full h-auto block"
                       priority
-                      sizes="(max-width: 768px) 100vw, 40vw"
+                      sizes="(max-width: 768px) 100vw, 448px"
                     />
-                    <div className="absolute top-3 left-3 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow">
-                      Layanan {data.name}
-                    </div>
                   </div>
 
                   <div className="space-y-4">

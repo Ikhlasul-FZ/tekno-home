@@ -108,7 +108,7 @@ export default async function CookerhoodCityPage({ params }: PageProps) {
 
       <main>
         {/* Hero Section */}
-        <section className="relative pt-12 pb-20 md:pt-16 md:pb-28 px-4 sm:px-6 lg:px-8 overflow-hidden bg-gradient-to-b from-surface-container-low/50 to-surface">
+        <section className="relative pt-12 pb-20 md:pt-16 md:pb-28 px-4 sm:px-6 lg:px-8 overflow-hidden bg-linear-to-b from-surface-container-low/50 to-surface">
           {/* Ambient Glows */}
           <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
           <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-secondary/10 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
@@ -204,18 +204,16 @@ export default async function CookerhoodCityPage({ params }: PageProps) {
               {/* Visual Card Column */}
               <div className="lg:col-span-5 relative">
                 <div className="relative mx-auto max-w-md bg-white rounded-[36px] p-6 shadow-2xl border border-primary/10 overflow-hidden">
-                  <div className="relative aspect-4/3 rounded-3xl overflow-hidden mb-6 shadow-md">
+                  <div className="relative rounded-3xl overflow-hidden mb-6 shadow-md">
                     <Image
-                      src="/cookerhood-hero.jpg"
-                      alt={`Servis Cooker Hood ${data.name}`}
-                      fill
-                      className="object-cover"
+                      src={data.heroImage}
+                      alt={`Jasa Service Cooker Hood ${data.name} dan Sekitarnya - Tekno Home`}
+                      width={1199}
+                      height={1312}
+                      className="w-full h-auto block"
                       priority
-                      sizes="(max-width: 768px) 100vw, 40vw"
+                      sizes="(max-width: 768px) 100vw, 448px"
                     />
-                    <div className="absolute top-3 left-3 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow">
-                      Layanan {data.name}
-                    </div>
                   </div>
 
                   <div className="space-y-4">
@@ -510,7 +508,7 @@ export default async function CookerhoodCityPage({ params }: PageProps) {
               </div>
 
               {/* Google Maps Embed Frame */}
-              <div className="lg:col-span-7 relative min-h-[360px] sm:min-h-[420px] rounded-[32px] md:rounded-[40px] overflow-hidden border-4 md:border-8 border-white shadow-2xl group">
+              <div className="lg:col-span-7 relative min-h-90 sm:min-h-105 rounded-[32px] md:rounded-[40px] overflow-hidden border-4 md:border-8 border-white shadow-2xl group">
                 <iframe
                   src={`https://maps.google.com/maps?q=${encodeURIComponent(data.mapQuery)}&t=&z=${data.slug === "bali" ? 10 : 12}&ie=UTF8&iwloc=&output=embed`}
                   width="100%"
@@ -519,7 +517,7 @@ export default async function CookerhoodCityPage({ params }: PageProps) {
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="w-full h-full grayscale-[15%] group-hover:grayscale-0 transition-all duration-700"
+                  className="w-full h-full grayscale-15 group-hover:grayscale-0 transition-all duration-700"
                   title={`Peta Wilayah Layanan Cooker Hood ${data.name}`}
                 ></iframe>
               </div>

@@ -700,7 +700,7 @@ export default function Home() {
 
       {/* Coming Soon Modal */}
       {comingSoonModal.isOpen && (
-        <div className="fixed inset-0 z-[1002] flex items-center justify-center p-4 sm:p-6">
+        <div className="fixed inset-0 z-1002 flex items-center justify-center p-4 sm:p-6">
           {/* Backdrop */}
           <div
             className="absolute inset-0 bg-black/75 backdrop-blur-md animate-fade-in cursor-pointer"

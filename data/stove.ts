@@ -14,6 +14,7 @@ export interface CityData {
   headline: string;
   subheadline: string;
   statusBadge: string;
+  heroImage: string;
   coverageAreas: string[];
   serviceHighlight: string;
   technicianEta: string;
@@ -56,6 +57,7 @@ export const stoveCities: Record<string, CityData> = {
     headline: "Service Kompor Panggilan Jakarta — Bergaransi & Teknisi Ahli",
     subheadline: "Solusi cepat dan aman untuk perbaikan kompor gas tanam (built-in hob), freestanding oven cooker, dan kompor induksi. Teknisi siap datang langsung ke rumah, apartemen, kafe, & resto di seluruh Jakarta.",
     statusBadge: "Layanan Panggilan Kompor Area Jakarta & Sekitarnya",
+    heroImage: "/kompor/k (6).jpeg",
     coverageAreas: [
       "Jakarta Selatan (Pondok Indah, Kebayoran Baru, Cilandak, Kemang, Tebet, Jagakarsa)",
       "Jakarta Barat (Puri Indah, Kebon Jeruk, Kembangan, Tanjung Duren, Meruya)",
@@ -174,6 +176,7 @@ export const stoveCities: Record<string, CityData> = {
     headline: "Service Kompor Panggilan Tangerang — Bergaransi Resmi",
     subheadline: "Layanan perbaikan kompor gas tanam, freestanding cooker, dan induksi di BSD City, Gading Serpong, Alam Sutera, Bintaro, Karawaci, dan seluruh Tangerang.",
     statusBadge: "Layanan Panggilan Area Tangerang",
+    heroImage: "/kompor/k (2).jpeg",
     coverageAreas: [
       "BSD City, Serpong & Cisauk",
       "Gading Serpong, Paramount & Kelapa Dua",
@@ -293,6 +296,7 @@ export const stoveCities: Record<string, CityData> = {
     headline: "Service Kompor Gas & Induksi Panggilan Bogor — Cepat & Bergaransi",
     subheadline: "Panggilan servis kompor ke rumah, villa, dan resto di kawasan Bogor Kota, Sentul City, Cibubur, Cimahpar, hingga kawasan wisata Puncak.",
     statusBadge: "Layanan Panggilan Area Bogor & Sekitarnya",
+    heroImage: "/kompor/k (5).jpeg",
     coverageAreas: [
       "Bogor Kota (Pajajaran, Baranangsiang, Bantarjati, Bogor Timur & Tengah)",
       "Sentul City, Babakan Madang",
@@ -412,6 +416,7 @@ export const stoveCities: Record<string, CityData> = {
     headline: "Service Kompor Panggilan Bali — Solusi Villa, Resto & Rumah Tinggal",
     subheadline: "Spesialis servis kompor freestanding, kompor tanam gas & induksi merk Eropa dan Asia di Denpasar, Badung, Seminyak, Canggu, Sanur, dan Ubud.",
     statusBadge: "Layanan Panggilan Area Bali & Sekitarnya",
+    heroImage: "/kompor/k (3).jpeg",
     coverageAreas: [
       "Denpasar (Sanur, Renon, Panjer, Denpasar Barat & Utara)",
       "Badung (Kuta, Seminyak, Kerobokan, Canggu, Tibubeneng, Pererenan)",
@@ -531,6 +536,7 @@ export const stoveCities: Record<string, CityData> = {
     headline: "Service Kompor Panggilan Surabaya — Teknisi Ahli & Bergaransi Resmi",
     subheadline: "Layanan servis kompor gas tanam, oven freestanding, dan kompor induksi panggilan terpercaya di Surabaya Barat, Timur, Pusat, Selatan, dan Utara.",
     statusBadge: "Pusat Layanan Teknisi Area Surabaya & Sekitarnya",
+    heroImage: "/kompor/k (4).jpeg",
     coverageAreas: [
       "Surabaya Barat (CitraLand, Graha Family, Pakuwon Mall, Sambikerep, HR Muhammad, Mayjen Sungkono)",
       "Surabaya Timur (Kertajaya, Mulyorejo, Dharmahusada, Rungkut, Galaxy Mall, Sutorejo)",
@@ -650,6 +656,7 @@ export const stoveCities: Record<string, CityData> = {
     headline: "Service Kompor Panggilan Medan — Cepat, Rapi & Bergaransi",
     subheadline: "Teknisi panggilan ahli perbaikan kompor gas dan induksi di Medan Petisah, Medan Selayang, Medan Sunggal, Medan Timur, Polonia, dan sekitarnya.",
     statusBadge: "Layanan Panggilan Area Kota Medan & Sekitarnya",
+    heroImage: "/kompor/k (1).jpeg",
     coverageAreas: [
       "Medan Petisah & Medan Baru",
       "Medan Selayang & Medan Sunggal",
